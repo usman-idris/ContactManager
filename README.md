@@ -42,7 +42,7 @@ The project has a User Secrets identifier. Keep real database credentials out of
 
 ## Privacy and testing
 
-The application seeds example contact records at startup. Verify that seed records contain only fictional or test data before using the project with real contacts or distributing a copy. Do not publish real personal contact information.
+The application seeds fictional contact records at startup so users can explore the CRUD workflow. Replace these examples only with data you are authorized to use, and avoid publishing real personal contact information.
 
 No automated test project is included in the repository. Project commands and tests were not run during this README review.
 
